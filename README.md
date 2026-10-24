@@ -1,24 +1,15 @@
 ### Hey there! 👋
 
-🎊 My name is Erik. I'm a Software Engineer @ Ollion
+My name is Erik. I'm a Software Engineer @ Ollion
 
-😄 My homepage is [erikjbrown.tech](https://erikjbrown.tech).
+My homepage is [erikjbrown.tech](https://erikjbrown.tech).
 
-🌱 I’m currently learning:
-Kubernetes, Helm, Flux, Kind, ArgoCD, Vault, & Terraform.
+I’m currently working on:
+RBAC integration for BFF paths and frontend gating.
 
-🏗️ I’m currently working on:
-Migrating EKS clusters to new k8s versions.
-
-⚡ Fun facts:
-I have a life outside of coding as well. Some of the things I enjoy include video games, custom PCs, anime, golf, and Jeeps! 
-
-🎢 Find more of my code on:
+Find more of my code on:
 - [NPM](https://www.npmjs.com/~erkjbro)
 - [Docker](https://hub.docker.com/u/erkjbro)
-
-📫 How to reach me: 
-Just use my email. Check my homepage for other options.
 
 <!--
 **erkjbro/erkjbro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

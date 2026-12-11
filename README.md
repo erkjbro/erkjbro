@@ -5,7 +5,7 @@ My name is Erik. I'm a Software Engineer @ Ollion
 My homepage is [erikjbrown.tech](https://erikjbrown.tech).
 
 I’m currently working on:
-RBAC integration for BFF paths and frontend gating.
+Production hardening company portal with client scoping and more.
 
 Find more of my code on:
 - [NPM](https://www.npmjs.com/~erkjbro)
